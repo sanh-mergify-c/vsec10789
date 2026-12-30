@@ -1,0 +1,7 @@
+merge_protections:
+  - name: probe
+    if:
+      - base = main
+    success_conditions:
+      - assignee = @vsec-in-10789
+      - assignee = @vsec-out-10789
